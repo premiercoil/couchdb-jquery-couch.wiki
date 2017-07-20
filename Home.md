@@ -1,4 +1,4 @@
-Welcome to the couchdb-jquery-couch wiki!
+# couchdb-jquery-couch
 
 
 @namespace
@@ -25,3 +25,41 @@ Outputs (for example):
  }
 ]
 </code></pre>
+
+## Methods
+
+- [activeTasks](activeTasks)
+- [allDbs](allDbs)
+- [config](config)
+- [session](session)
+- [userDb](userDb)
+- [signup](signup)
+- [login](login)
+- [logout](logout)
+- [db](db)
+- [db.compact](db.compact)
+- [db.viewCleanup](db.viewCleanup)
+- [db.compactView](db.compactView)
+- [db.create](db.create)
+- [db.drop](db.drop)
+- [db.info](db.info)
+- [db.changes](db.changes)
+- [db.changes.onChange](db.changes.onChange)
+- [db.changes.stop](db.changes.stop)
+- [db.allDocs](db.allDocs)
+- [db.allDesignDocs](db.allDesignDocs)
+- [db.allApps](db.allApps)
+- [db.openDoc](db.openDoc)
+- [db.saveDoc](db.saveDoc)
+- [db.bulkSave](db.bulkSave)
+- [db.removeDoc](db.removeDoc)
+- [db.bulkRemove](db.bulkRemove)
+- [db.copyDoc](db.copyDoc)
+- [db.query](db.query)
+- [db.list](db.list)
+- [db.view](db.view)
+- [db.getDbProperty](db.getDbProperty)
+- [db.setDbProperty](db.setDbProperty)
+- [info](info)
+- [replicate](replicate)
+- [newUUID](newUUID)
