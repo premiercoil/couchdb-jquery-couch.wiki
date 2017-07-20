@@ -14,7 +14,9 @@ jQuery.ajax settings</a>
     console.log(data);
   }
 });</code></pre>
+
 Outputs (for example):
+
 <pre><code>
 [
  {
@@ -25,6 +27,11 @@ Outputs (for example):
  }
 ]
 </code></pre>
+
+Starter:
+```
+var $db = $.couch.db("mydatabase");
+```
 
 ## Methods
 
