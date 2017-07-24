@@ -17,16 +17,14 @@ jQuery.ajax settings</a>
 
 Outputs (for example):
 
-<pre><code>
-[
+<pre><code>[
  {
   "pid" : "<0.11599.0>",
   "status" : "Copied 0 of 18369 changes (0%)",
   "task" : "recipes",
   "type" : "Database Compaction"
  }
-]
-</code></pre>
+]</code></pre>
 
 Starter:
 ```
@@ -38,11 +36,14 @@ var $db = $.couch.db("mydatabase");
 - [activeTasks](activeTasks)
 - [allDbs](allDbs)
 - [config](config)
+- [info](info)
+- [newUUID](newUUID)
+- [login](login)
+- [logout](logout)
+- [replicate](replicate)
 - [session](session)
 - [userDb](userDb)
 - [signup](signup)
-- [login](login)
-- [logout](logout)
 - [db](db)
 - [db.compact](db.compact)
 - [db.viewCleanup](db.viewCleanup)
@@ -67,6 +68,3 @@ var $db = $.couch.db("mydatabase");
 - [db.view](db.view)
 - [db.getDbProperty](db.getDbProperty)
 - [db.setDbProperty](db.setDbProperty)
-- [info](info)
-- [replicate](replicate)
-- [newUUID](newUUID)
