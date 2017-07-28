@@ -11,3 +11,19 @@ $db.allApps({
 	}
 })
 ```
+
+Which returns something like:
+
+```
+{
+  _id: "_design/<name>",
+  _rev: "blahblahblah",
+  attachments_md5: {...},
+  filters: {...},
+  lists: {...},
+  shows: {...},
+  validate_doc_update(newDoc,oldDoc,userCtx){...},
+  views: {...},
+  _attachments: {...}
+}
+```
