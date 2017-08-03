@@ -7,3 +7,6 @@ Executes the specified view-name from the specified design-doc design document, 
 @param {String} name View to run list against (string should have the design-doc name followed by a slash and the view name)
 
 @param {ajaxSettings} options <a href="http://api.jquery.com/jQuery.ajax/#jQuery-ajax-settings">jQuery ajax settings</a>
+
+
+e.g. `$db.list('app/ul').then(fn)`
