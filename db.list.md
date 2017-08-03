@@ -12,4 +12,4 @@ Fetch a _list view output, you can specify a list of <code>keys</code> in the op
 
 @param {ajaxSettings} ajaxOptions <a href="http://api.jquery.com/jQuery.ajax/#jQuery-ajax-settings">jQuery ajax settings</a>
 
-e.g. `$db.list('app/ul', 'all')`
+e.g. `$db.list('app/ul', 'all').then(fn)`
